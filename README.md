@@ -41,6 +41,7 @@ This is a testing fraework built with Playwright and Typescript using Page Objec
 2. **Did you use AI to aid with any of this exercise? If so, where and why?**
     - Honestly yes, there was a point that I was 100% sure I was using the correct locators however I couldn't figure out why Playwright couldn't find the locators. Rather than spending a lot of time going deep into the error message and figuring out what's wrong, I asked Claude (the AI agent I have) to summarise the error and let me know where to look. With that help I was able to quickly implement a method in the BasePage to get around the cookie consent overlay and ad issues that isn't clearly visible when you navigate to the site. What I could have spent 20 minutes figuring out took me 2 minutes to resolve, so seemed like the best case to use it.
     - Had it do some grunt work with setting up the testData.ts rather than doing it myself, fairly simple and tedious to do but AI can do it slightly quicker than I can.
+    - Also used Claude to push up to github
 
 3. **Anything you'd improve or add given more time**
     - Possibly using some of playwrights API features to set up states for the tests, rather than progressing a whole flow. However saying that, the tests I wrote are pretty simple for end to end flows, so probably not necessary.
